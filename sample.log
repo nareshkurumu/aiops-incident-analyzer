@@ -1,0 +1,10 @@
+sshd accepted publickey for lab user
+systemd started scheduled job
+kernel: Out of memory: Killed process 1234 (demo)
+backup completed successfully
+app: No space left on device
+sshd: Failed password for demo from 192.0.2.11
+kernel: Buffer I/O error on demo device
+app: connection timed out
+application health check passed
+systemd: failed to start demo service
